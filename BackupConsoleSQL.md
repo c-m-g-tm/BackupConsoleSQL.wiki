@@ -4,20 +4,22 @@
 
 ## Microsoft SQL Express DB Sicherung – Automatisch
 
-Um die SQL Express Datenbank zu sichern jeden Tag um 5 Uhr muss eine EXE File gestartet sein.
+SQL Express automatische Batch Datensicherung um 5, 18, 24 Uhr jeden Tag 3 mal ausgeführt.
 
-<img width="945" height="548" alt="image" src="https://github.com/user-attachments/assets/efc6c862-e080-4276-ad83-e3a23fd9ed1f" />
+<img width="605" height="350" alt="shell sqlbackup exe" src="https://github.com/user-attachments/assets/2ae75af7-3426-45e3-8d39-a6db4bded91c" />
 
 ACHTUNG:  NET Framework 9 wird benötigt – Vorher installieren 
 Dazu benötigt man ein XML File - C:\xmlbackupsql
 
 <root>
     <id1>Server=E00021\SQLEXPRESSEROWA;Database=emc;User Id=sa;Password=MNgbOI5cznEPJPhnEb2D;</id1>
-    <id2>C:\Backups\emc.bak</id2>
+    <id2>C:\Backups\emc_</id2>
 </root>
 
-Id2 funktioniert derzeit so nicht.
+
 Id1 muss der derzeitigen Server=HOSTNAME / eingetragen werden.
+Id2  Datensicherungspfad.
+
 Ordner muss in C:\xmlbackupsql\xmlbackupsql.xml stehen.
 
 Backup Ordner ist C:\Backups
