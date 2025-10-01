@@ -6,7 +6,8 @@
 
 SQL Express automatische Batch Datensicherung um 5, 18, 24 Uhr jeden Tag 3 mal ausgeführt.
 
-<img width="605" height="350" alt="shell sqlbackup exe" src="https://github.com/user-attachments/assets/2ae75af7-3426-45e3-8d39-a6db4bded91c" />
+![shell sqlbackup exe](https://github.com/user-attachments/assets/e7924c5b-9310-40c4-a939-1b59a708c1e7)
+
 
 ACHTUNG:  NET Framework 9 wird benötigt – Vorher installieren 
 Dazu benötigt man ein XML File - C:\xmlbackupsql
@@ -43,7 +44,7 @@ Bei W11 hier eintragen!
 shell:common startup         EXE Verknüpfung …. ablegen
 
 So wenn alles angelegt wurde muss der Rechner neu gestartet werden.
-Jeden Tag um 5:00:00 Uhr wird eine Automatisches Backup erstellt.
+SQL Express automatische Batch Datensicherung um 5, 18, 24 Uhr jeden Tag 3 mal ausgeführt.
 
 Hinweis: Die letzten 10 *.bak werden automatisch gelöscht.
 
